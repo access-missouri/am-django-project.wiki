@@ -1,0 +1,1 @@
+MEC data is pulled in through command line importers which work out of `~/mec/` on your personal computer. Most of the importers use CSV files from the [MEC CSV Export Tool](https://mec.mo.gov/MEC/Campaign_Finance/CF_ContrCSV.aspx).
